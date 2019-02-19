@@ -9,12 +9,11 @@ The purpose of Lab #4 is to experiment with different levels of voltage gain (un
 * Wires
 * Resistors (1.5M, 270k, 330k, 150k, 8.2k, 68k (x2), 10k, 1k (x2)) 
 * Potentiometers (x2)
-* DMM Multimeter
 * DC Power Supply 
 # Assembly Procedures
 
 # Test Equipment
-
+* DMM Multimeter
 # Test Procedures
 
 # Test Results
