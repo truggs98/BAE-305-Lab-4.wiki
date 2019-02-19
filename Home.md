@@ -65,6 +65,10 @@ The first circuit preformed as expected. The second and third did not at in any 
 
 2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.
 
+We observed that the maximum gain had a limit of sorts as we changed from unity gain to moderate gain to high gain (circuits 1 to 3).
+
 3.  Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?
+
+Yes, we experienced the decreasing Vout as the frequency increased towards 20,000 Hz.
 
 4.  Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.
