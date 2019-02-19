@@ -52,7 +52,7 @@ Circuit 3:
 
 ![3](https://user-images.githubusercontent.com/46691767/52984175-5423a080-33bc-11e9-9b23-7909d61af25d.jpg)
 
-This gain is supposed to be as high as 30-40x higher from measurement 1 to 2.
+This gain is supposed to be as high as 30-40x higher from measurement 1 to 2. Again, our results did not show this.
 
 # Discussion
 
