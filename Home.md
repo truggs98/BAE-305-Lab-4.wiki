@@ -12,7 +12,7 @@ The purpose of Lab #4 is to experiment with different levels of voltage gain (un
 * Voltage divider 
 * 0.1 μF Capacitor
 * Breadboard 
-* Digital Multimeter (DMM)
+
 
 # Assembly Procedures
 1. Construct the unity gain inverting op amp circuit shown in the lab manual. 
