@@ -12,6 +12,7 @@ The purpose of Lab #4 is to experiment with different levels of voltage gain (un
 * Voltage divider 
 * 0.1 μF Capacitor
 * Breadboard 
+* Digital Multimeter (DMM)
 
 # Assembly Procedures
 1. Construct the unity gain inverting op amp circuit shown in the lab manual. 
@@ -59,6 +60,8 @@ For steps 3-5, our TA Robbie showed us the results. For step 3, we increase the 
 # Discussion
 
 1.  Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
+
+The first circuit preformed as expected. The second and third did not at in any sort of normal fashion. Our TA, Robbie, said to include that even he did not know why it wasn't working properly. So, we must expected that our DMM wasn't working properly. 
 
 2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.
 
