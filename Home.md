@@ -31,7 +31,8 @@ The purpose of Lab #4 is to experiment with different levels of voltage gain (un
 1. Adjust the potentiometer to effect the input voltage and collect Vo vs. Vi data for various points as the output is adjusted from 0V through the saturation point.
 2. Switch the supply on the potentiometer to the negative voltage supply and perform the same test. Get 8 points on each side. (Do steps 1 and 2 for each circuit built). 
 3. After constructing the voltage follower, check to see that the input and output voltage is the same. Try it at several DC inputs. Connect the function generator to the input and find out what the frequency limit is for the 741 op amp. 
-4. After constructing an integrating op amp, observe and sketch the input and output waveforms for 100 Hz sine, square, and triangle waves. 
+4. After constructing an integrating op amp, observe and sketch the input and output waveforms for 100 Hz sine, square, and triangle waves.  
+5. Perform similar tests as in step 5 on a differentiating op amp configuration.
 
 
 # Test Results
