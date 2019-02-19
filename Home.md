@@ -25,6 +25,17 @@ The purpose of Lab #4 is to experiment with different levels of voltage gain (un
 # Test Procedures
 
 # Test Results
+Circuit 1:
+
+![1](https://user-images.githubusercontent.com/46691767/52984152-40783a00-33bc-11e9-807f-ba3373bca31a.jpg)
+
+Circuit 2: 
+
+![2](https://user-images.githubusercontent.com/46691767/52984166-4c63fc00-33bc-11e9-9e66-c796f8d1f294.jpg)
+
+Circuit 3:
+
+![3](https://user-images.githubusercontent.com/46691767/52984175-5423a080-33bc-11e9-9b23-7909d61af25d.jpg)
 
 
 # Discussion
