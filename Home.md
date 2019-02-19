@@ -54,6 +54,8 @@ Circuit 3:
 
 This gain is supposed to be as high as 30-40x higher from measurement 1 to 2. Again, our results did not show this.
 
+For steps 3-5, our TA Robbie showed us the results. For step 3, we increase the frequency to - 2000 Hz where the output of final Voltage can't keep up the pace, so it decreases instead. For step 4, we can input a sin wave, and will spit out a cos wave. The opposite output for this means we would take the derivative of these two answer.
+
 # Discussion
 
 1.  Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
