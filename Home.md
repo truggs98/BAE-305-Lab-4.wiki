@@ -46,7 +46,7 @@ Circuit 2:
 
 ![2](https://user-images.githubusercontent.com/46691767/52984166-4c63fc00-33bc-11e9-9e66-c796f8d1f294.jpg)
 
-This is an inverting gain amp.
+This is an inverting gain amp. Obviously, our results did not show this.
 
 Circuit 3:
 
