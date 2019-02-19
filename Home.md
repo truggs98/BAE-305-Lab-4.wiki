@@ -72,3 +72,5 @@ We observed that the maximum gain had a limit of sorts as we changed from unity 
 Yes, we experienced the decreasing Vout as the frequency increased towards 20,000 Hz.
 
 4.  Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.
+
+There was so much trouble calculating values, Robbie our TA, said that for the most part our lab we completed the tasks properly.
